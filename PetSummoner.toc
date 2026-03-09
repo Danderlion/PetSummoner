@@ -1,0 +1,8 @@
+## Interface: 120001
+## Title: Pet Summoner
+## Notes: Summon pets from stable slots with clickable button
+## Version: 1.0.0
+## Author: YourName
+## SavedVariables: PetSummoner_Saved
+
+PetSummoner.lua
